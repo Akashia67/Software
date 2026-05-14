@@ -147,7 +147,7 @@ strcpy(c,p.name);
 remove(c);
 do{
 printf("どのパーツを変えますか？髪...1/目...2/鼻...3/口...4:");
-if(scanf("%d",&w)!=1){printf("文字列が入力されました\n");return 1;}
+if(scanf("%d",&w)!=1){printf("文字列が入力されました。数字を入力してください。\n");return 1;}
 if(w!=1&&w!=2&&w!=3&&w!=4)
 printf("範囲外の値が入力されました\n");
 }while(w!=1&&w!=2&&w!=3&&w!=4);
